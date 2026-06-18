@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoPro Stopwatch</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Hero Section -->
+    <div class="hero">
+         <div class="theme-toggle">
+        <button id="themeBtn">🌙</button>
+    </div>
+
+        <h1>
+            <i class="fa-solid fa-stopwatch"></i>
+            ChronoPro Stopwatch
+        </h1>
+
+        <p>
+            Professional Stopwatch with Lap Tracking and Countdown Timer
+        </p>
+
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+
+        <button
+            class="tab active"
+            id="stopwatchTab">
+
+            <i class="fa-solid fa-stopwatch"></i>
+            STOPWATCH
+
+        </button>
+
+        <button
+            class="tab"
+            id="countdownTab">
+
+            <i class="fa-solid fa-hourglass-half"></i>
+            COUNTDOWN
+
+        </button>
+
+    </div>
+
+    <!-- Timer -->
+    <div class="timer-box">
+
+        <h2 id="display">
+            00:00:00.00
+        </h2>
+
+        <p id="status">
+            Ready to Start
+        </p>
+
+    </div>
+
+    <!-- Control Buttons -->
+    <div class="controls">
+
+        <button id="startBtn">
+
+            <i class="fa-solid fa-play"></i>
+            START
+
+        </button>
+
+        <button id="pauseBtn">
+
+            <i class="fa-solid fa-pause"></i>
+            PAUSE
+
+        </button>
+
+        <button id="lapBtn">
+
+            <i class="fa-solid fa-stopwatch"></i>
+            LAP
+
+        </button>
+
+        <button id="resetBtn">
+
+            <i class="fa-solid fa-rotate-right"></i>
+            RESET
+
+        </button>
+
+    </div>
+
+    <!-- Theme Section -->
+    <div class="theme-section">
+
+        <h3>
+            SELECT THEME
+        </h3>
+
+        <div class="themes">
+
+            <div
+                class="theme blue active-theme"
+                data-color="#3b82f6"
+                title="Blue Theme">
+            </div>
+
+            <div
+                class="theme purple"
+                data-color="#9333ea"
+                title="Purple Theme">
+            </div>
+
+            <div
+                class="theme pink"
+                data-color="#ec4899"
+                title="Pink Theme">
+            </div>
+
+            <div
+                class="theme ocean"
+                data-color="#06b6d4"
+                title="Ocean Theme">
+            </div>
+
+            <div
+                class="theme green"
+                data-color="#22c55e"
+                title="Green Theme">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Analytics Section -->
+    <div class="stats">
+
+        <div class="card">
+
+            <h2 id="fastest">
+                --
+            </h2>
+
+            <p>
+                ⚡ Fastest Lap
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h2 id="slowest">
+                --
+            </h2>
+
+            <p>
+                🐢 Slowest Lap
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h2 id="average">
+                --
+            </h2>
+
+            <p>
+                📈 Average Lap
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h2 id="totalLaps">
+                0
+            </h2>
+
+            <p>
+                🏁 Total Laps
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Lap History -->
+    <div class="laps-box">
+
+        <h2>
+
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            LAP TIMES
+
+        </h2>
+
+        <ul id="lapList">
+
+            <li class="empty">
+
+                No lap times recorded yet
+
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            ⌨️ Shortcuts:
+            Space = Start/Pause |
+            L = Lap |
+            R = Reset
+        </p>
+
+        <p>
+            © 2026 ChronoPro Stopwatch
+        </p>
+
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
